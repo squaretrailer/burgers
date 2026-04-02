@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/squaretrailer/burgers/issues"
   },
-  "homepage": "https://github.com/squaretrailer/burgers#readme"
+  "homepage": "https://github.com/squaretrailer/burgers#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
 }
+
